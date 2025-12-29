@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>PDF Viewer</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      overflow: auto;
+    }
+
+    #viewer {
+      position: relative;
+    }
+
+    canvas {
+      display: block;
+      margin: 0 auto;
+    }
+
+    .highlight {
+      background: rgba(255, 255, 0, 0.6);
+      position: absolute;
+      pointer-events: none;
+      border-radius: 3px;
+    }
+
+    #loading {
+      color: #ccc;
+      text-align: center;
+      margin-top: 20px;
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+<div id="loading">Loading document…</div>
+
+<div id="viewer">
+  <canvas id="pdf-canvas"></canvas>
+</div>
+
+<!-- PDF.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<!-- Viewer logic -->
+<script src="/static/viewer.js"></script>
+
+</body>
+</html>

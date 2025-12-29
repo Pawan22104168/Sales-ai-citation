@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+python-docx
+pandas
+openpyxl
+python-multipart
+sentence-transformers
+torch
